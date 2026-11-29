@@ -1,0 +1,2 @@
+root        1352       1  0 23:56 ?        00:00:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+root        1357      13  0 23:57 pts/1    00:00:00 tee ssh_process.txt
